@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-21T20:51:54Z",
-  "matchesLoaded": 74,
+  "lastUpdated": "2026-12-22T18:49:57Z",
+  "matchesLoaded": 72,
   "scrapedMatchIds": [
     "1527674",
     "1527675",
@@ -75,14 +75,8 @@
     "1535464",
     "1535465"
   ],
-  "liveMatchIds": [
-    "1527685",
-    "1529305"
-  ],
-  "liveMatchNames": [
-    "DC vs RR",
-    "PBKS vs KKR"
-  ],
+  "liveMatchIds": [],
+  "liveMatchNames": [],
   "teams": {
     "Adi": {
       "displayName": "Adi's Team",
@@ -1122,9 +1116,9 @@
       ]
     },
     "Axar Patel": {
-      "runs": 162,
+      "runs": 128,
       "wickets": 9,
-      "catches": 6,
+      "catches": 4,
       "stumpings": 0,
       "run_outs": 0,
       "matches": [
@@ -1223,15 +1217,6 @@
           "date": "24 May",
           "runs": 39,
           "wickets": 1,
-          "catches": 2,
-          "stumpings": 0,
-          "run_outs": 0
-        },
-        {
-          "name": "DC vs RR",
-          "date": "17 May",
-          "runs": 34,
-          "wickets": 0,
           "catches": 2,
           "stumpings": 0,
           "run_outs": 0
@@ -1887,9 +1872,9 @@
       ]
     },
     "Yashasvi Jaiswal": {
-      "runs": 279,
+      "runs": 267,
       "wickets": 0,
-      "catches": 3,
+      "catches": 2,
       "stumpings": 0,
       "run_outs": 1,
       "matches": [
@@ -1989,15 +1974,6 @@
           "runs": 39,
           "wickets": 0,
           "catches": 0,
-          "stumpings": 0,
-          "run_outs": 0
-        },
-        {
-          "name": "DC vs RR",
-          "date": "17 May",
-          "runs": 12,
-          "wickets": 0,
-          "catches": 1,
           "stumpings": 0,
           "run_outs": 0
         }
@@ -2634,7 +2610,7 @@
       ]
     },
     "KL Rahul": {
-      "runs": 495,
+      "runs": 439,
       "wickets": 0,
       "catches": 2,
       "stumpings": 1,
@@ -2734,15 +2710,6 @@
           "name": "KKR vs DC",
           "date": "24 May",
           "runs": 60,
-          "wickets": 0,
-          "catches": 0,
-          "stumpings": 0,
-          "run_outs": 0
-        },
-        {
-          "name": "DC vs RR",
-          "date": "17 May",
-          "runs": 56,
           "wickets": 0,
           "catches": 0,
           "stumpings": 0,
@@ -2985,7 +2952,7 @@
       ]
     },
     "Vaibhav Suryavanshi": {
-      "runs": 599,
+      "runs": 553,
       "wickets": 0,
       "catches": 2,
       "stumpings": 0,
@@ -3084,15 +3051,6 @@
         {
           "name": "KKR vs RR",
           "date": "19 Apr",
-          "runs": 46,
-          "wickets": 0,
-          "catches": 0,
-          "stumpings": 0,
-          "run_outs": 0
-        },
-        {
-          "name": "DC vs RR",
-          "date": "17 May",
           "runs": 46,
           "wickets": 0,
           "catches": 0,
@@ -3309,15 +3267,6 @@
         {
           "name": "PBKS vs LSG",
           "date": "23 May",
-          "runs": 0,
-          "wickets": 0,
-          "catches": 0,
-          "stumpings": 0,
-          "run_outs": 0
-        },
-        {
-          "name": "PBKS vs KKR",
-          "date": "6 Apr",
           "runs": 0,
           "wickets": 0,
           "catches": 0,
@@ -3849,7 +3798,7 @@
       ]
     },
     "Finn Allen": {
-      "runs": 249,
+      "runs": 243,
       "wickets": 0,
       "catches": 1,
       "stumpings": 0,
@@ -3931,15 +3880,6 @@
           "name": "LSG vs KKR",
           "date": "9 Apr",
           "runs": 9,
-          "wickets": 0,
-          "catches": 0,
-          "stumpings": 0,
-          "run_outs": 0
-        },
-        {
-          "name": "PBKS vs KKR",
-          "date": "6 Apr",
-          "runs": 6,
           "wickets": 0,
           "catches": 0,
           "stumpings": 0,
@@ -4736,15 +4676,6 @@
           "catches": 0,
           "stumpings": 0,
           "run_outs": 0
-        },
-        {
-          "name": "PBKS vs KKR",
-          "date": "6 Apr",
-          "runs": 0,
-          "wickets": 0,
-          "catches": 0,
-          "stumpings": 0,
-          "run_outs": 0
         }
       ]
     },
@@ -5362,7 +5293,7 @@
     "Prabhsimran Singh": {
       "runs": 510,
       "wickets": 0,
-      "catches": 7,
+      "catches": 5,
       "stumpings": 1,
       "run_outs": 1,
       "matches": [
@@ -5481,15 +5412,6 @@
           "wickets": 0,
           "catches": 1,
           "stumpings": 1,
-          "run_outs": 0
-        },
-        {
-          "name": "PBKS vs KKR",
-          "date": "6 Apr",
-          "runs": 0,
-          "wickets": 0,
-          "catches": 2,
-          "stumpings": 0,
           "run_outs": 0
         }
       ]
@@ -6529,7 +6451,7 @@
       ]
     },
     "Riyan Parag": {
-      "runs": 184,
+      "runs": 133,
       "wickets": 1,
       "catches": 4,
       "stumpings": 0,
@@ -6611,15 +6533,6 @@
           "name": "KKR vs RR",
           "date": "19 Apr",
           "runs": 12,
-          "wickets": 0,
-          "catches": 0,
-          "stumpings": 0,
-          "run_outs": 0
-        },
-        {
-          "name": "DC vs RR",
-          "date": "17 May",
-          "runs": 51,
           "wickets": 0,
           "catches": 0,
           "stumpings": 0,
